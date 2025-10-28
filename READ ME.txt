@@ -1,0 +1,11 @@
+Hi sir Josua!!!
+
+1. databse name: pup_classroom_reservation
+
+2. Url of client-side homepage: http://localhost/ISKEDMO%20(PUP%20CLASSROOM%20RESERVATION)/PHP/index.php
+
+3. Url of admin-side homepage: http://localhost/ISKEDMO%20(PUP%20CLASSROOM%20RESERVATION)/PHP/admin.php
+
+4. admin account:
+username: admin
+password: admin123

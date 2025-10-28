@@ -1,0 +1,85 @@
+.header {
+  font-family: "Montserrat", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.card-img,
+.img-fluid {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+/* Add this CSS to your stylesheet */
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.logo {
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+/* Mobile-specific styles */
+@media (max-width: 991.98px) {
+
+  /* Add spacing and border when navbar collapses */
+  .navbar-collapse {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Make welcome text display as block on mobile */
+  .navbar-text {
+    margin-bottom: 0.5rem;
+    display: block;
+    text-align: center;
+  }
+
+  /* Better spacing for nav links on mobile */
+  .nav-link {
+    padding: 0.5rem 0;
+    text-align: center;
+  }
+
+  /* Center the badge on mobile */
+  .badge {
+    display: block;
+    margin-top: 0.25rem;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Ensure proper spacing on larger screens */
+@media (min-width: 992px) {
+  .navbar-nav .nav-link:last-child {
+    margin-right: 0;
+  }
+}
+
+.classroom-image {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
